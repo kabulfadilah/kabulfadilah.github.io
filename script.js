@@ -1,25 +1,22 @@
-const toggle = document.querySelector(".menu-toggle");
-const links = document.querySelector(".nav-links");
-if (toggle && links) {
-  toggle.addEventListener("click", () => {
-    const open = links.classList.toggle("open");
-    toggle.setAttribute("aria-expanded", String(open));
-    toggle.textContent = open ? "×" : "☰";
-  });
-  links.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
-    links.classList.remove("open");
-    toggle.setAttribute("aria-expanded", "false");
-    toggle.textContent = "☰";
-  }));
-}
-document.getElementById("year").textContent = new Date().getFullYear();
+const menuButton = document.querySelector(".menu-toggle");
+const navLinks = document.querySelector(".nav-links");
 
-// Placeholder links are intentionally disabled until you add your real profile URLs.
-document.querySelectorAll("[data-placeholder-link]").forEach(link => {
-  link.addEventListener("click", event => {
-    if (link.getAttribute("href") === "#") {
-      event.preventDefault();
-      alert("Please replace this placeholder with your real profile or publication URL in index.html.");
-    }
+if (menuButton && navLinks) {
+  menuButton.addEventListener("click", () => {
+    const isOpen = menuButton.getAttribute("aria-expanded") === "true";
+    menuButton.setAttribute("aria-expanded", String(!isOpen));
+    menuButton.setAttribute("aria-label", isOpen ? "Open navigation menu" : "Close navigation menu");
+    navLinks.classList.toggle("open", !isOpen);
   });
-});
+
+  navLinks.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      menuButton.setAttribute("aria-expanded", "false");
+      menuButton.setAttribute("aria-label", "Open navigation menu");
+      navLinks.classList.remove("open");
+    });
+  });
+}
+
+const year = document.getElementById("year");
+if (year) year.textContent = new Date().getFullYear();
