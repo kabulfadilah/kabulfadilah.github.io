@@ -15,7 +15,7 @@ body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 "Source Sans P
 a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
 .masthead{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
-.mast-in{max-width:1080px;margin:0 auto;padding:.8rem 1.2rem;display:flex;gap:1.4rem;align-items:center;flex-wrap:wrap}
+.mast-in{max-width:1080px;margin:0 auto;padding:.8rem 1.2rem;display:flex;gap:1.2rem;align-items:center;flex-wrap:wrap}
 .mast-in .title{font-weight:700;color:var(--fg);margin-right:auto}
 .mast-in a.nav{color:var(--fg)}.mast-in a.nav.on{color:var(--accent);font-weight:600}
 .wrap{max-width:1080px;margin:0 auto;padding:2rem 1.2rem 3rem;display:grid;grid-template-columns:230px 1fr;gap:3rem}
@@ -30,8 +30,9 @@ aside .bio{color:var(--muted);font-size:.92rem;margin:.3rem 0 1rem}
 main h1{margin-top:0;font-size:2rem;border-bottom:1px solid var(--line);padding-bottom:.4rem}
 main h2{margin-top:2rem;font-size:1.3rem}
 .view{display:none}.view.on{display:block}
-.pub{padding:.9rem 1rem;margin:.8rem 0;background:var(--card);border-left:3px solid var(--accent);border-radius:3px}
-.pub small,.muted{color:var(--muted)}
+.item{padding:.9rem 1rem;margin:.8rem 0;background:var(--card);border-left:3px solid var(--accent);border-radius:3px}
+.item small,.muted{color:var(--muted)}
+.date{display:inline-block;min-width:6.5rem;color:var(--muted);font-size:.9rem}
 .tags span{display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.1rem .7rem;margin:0 .3rem .3rem 0;font-size:.85rem}
 footer{border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;text-align:center;padding:1.2rem}
 @media(max-width:760px){.wrap{grid-template-columns:1fr;gap:1.5rem}.avatar{width:130px;height:130px;font-size:2.6rem}.meta{text-align:center}}
@@ -39,10 +40,13 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;text
 </head>
 <body>
 <header class="masthead"><div class="mast-in">
-<a class="title" href="#home">Aquatic Ecotoxicology &amp; Ultrafine Bubbles</a>
+<a class="title" href="#home">Kabul Fadilah</a>
+<a class="nav" data-v="home" href="#home">Home</a>
+<a class="nav" data-v="profile" href="#profile">Profile</a>
 <a class="nav" data-v="research" href="#research">Research</a>
-<a class="nav" data-v="publications" href="#publications">Publications</a>
-<a class="nav" href="https://kabulfadilah.wordpress.com" target="_blank" rel="noopener">Blog</a>
+<a class="nav" data-v="lectures" href="#lectures">Lectures</a>
+<a class="nav" data-v="news" href="#news">News</a>
+<a class="nav" data-v="opinion" href="#opinion">Opinion</a>
 </div></header>
 
 <div class="wrap">
@@ -63,32 +67,73 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;text
 
 <main>
 <section class="view" id="home">
-<h1>Kabul Fadilah</h1>
-<p>PhD-level researcher in aquatic ecotoxicology<br>UPN Jatim (Indonesia)</p>
-<p>I study how <strong>ultrafine bubble (UFB) water</strong> changes the toxicity of contaminants to freshwater organisms. My test organism is the chironomid midge <em>Polypedilum nubifer</em>, a sensitive benthic species that lets me measure acute and sublethal responses under controlled exposure conditions.</p>
-<p>My published work covers acute metal toxicity, cadmium-specific effects, and the toxicity of triclosan. Papers have appeared in <em>Ecological Engineering &amp; Environmental Technology</em> and <em>Environmental Analysis, Health and Toxicology</em> (Fadilah et al. 2024, 2025, 2026).</p>
-<h2>Research focus</h2>
-<div class="tags"><span>Ultrafine bubbles</span><span>Metal toxicity</span><span>Cadmium</span><span>Triclosan</span><span>Chironomidae</span><span><em>Polypedilum nubifer</em></span></div>
-<p><a href="#research">More about my research →</a> &nbsp; <a href="#publications">Publications →</a></p>
+<h1>Welcome</h1>
+<p>I am a PhD-level researcher in aquatic ecotoxicology at UPN Jatim. I study how <strong>ultrafine bubble (UFB) water</strong> changes the toxicity of contaminants to freshwater organisms, using the chironomid midge <em>Polypedilum nubifer</em> as my test organism.</p>
+<p>My published work covers acute metal toxicity, cadmium-specific effects, and triclosan toxicity, in <em>Ecological Engineering &amp; Environmental Technology</em> and <em>Environmental Analysis, Health and Toxicology</em>.</p>
+<div class="tags"><span>Ultrafine bubbles</span><span>Metal toxicity</span><span>Cadmium</span><span>Triclosan</span><span>Chironomidae</span></div>
+<h2>Explore</h2>
+<ul>
+<li><a href="#profile">Profile</a>: background and affiliation</li>
+<li><a href="#research">Research</a>: projects and publications</li>
+<li><a href="#lectures">Lectures</a>: teaching and talks</li>
+<li><a href="#news">News</a>: latest updates</li>
+<li><a href="#opinion">Opinion</a>: essays and commentary</li>
+</ul>
+</section>
+
+<section class="view" id="profile">
+<h1>Profile</h1>
+<p><strong>Kabul Fadilah</strong><br>PhD-level researcher, aquatic ecotoxicology<br>UPN “Veteran” Jawa Timur, Indonesia</p>
+<h2>About</h2>
+<p>My research examines how ultrafine bubble water modulates the toxicity of contaminants to aquatic organisms, with applications in environmental engineering and risk assessment.</p>
+<h2>Expertise</h2>
+<div class="tags"><span>Aquatic ecotoxicology</span><span>Ultrafine bubble (UFB) water</span><span>Metal toxicity</span><span>Chironomid bioassays</span><span>Emerging contaminants</span></div>
+<h2>Education</h2>
+<p class="muted">Add your degrees, universities and years here.</p>
+<h2>Contact</h2>
+<p><a href="mailto:you@example.com">you@example.com</a> · <a href="https://kabulfadilah.wordpress.com" target="_blank" rel="noopener">kabulfadilah.wordpress.com</a></p>
 </section>
 
 <section class="view" id="research">
 <h1>Research</h1>
 <h2>Ultrafine bubble water and toxicity modulation</h2>
-<p>Ultrafine bubbles are gas bubbles below one micrometre in diameter that persist in water for long periods. My research asks whether UFB-treated water alters how toxicants affect aquatic organisms, and what that means for environmental engineering and risk assessment.</p>
+<p>Ultrafine bubbles are gas bubbles below one micrometre in diameter that persist in water for long periods. I ask whether UFB-treated water alters how toxicants affect aquatic organisms, and what this means for environmental engineering and risk assessment.</p>
 <h2>Test organism</h2>
-<p><em>Polypedilum nubifer</em> (Chironomidae) is used as the model organism across my toxicity assays.</p>
+<p><em>Polypedilum nubifer</em> (Chironomidae) is the model organism across my toxicity assays.</p>
 <h2>Contaminants studied</h2>
-<ul><li>Metals: acute toxicity assays</li><li>Cadmium: specific effects</li><li>Triclosan: toxicity assessment</li></ul>
+<ul><li>Metals: acute toxicity</li><li>Cadmium: specific effects</li><li>Triclosan: toxicity assessment</li></ul>
+<h2>Publications</h2>
+<p class="muted">Add titles, co-authors and DOIs to each entry.</p>
+<div class="item"><strong>Fadilah et al. (2024)</strong><br><small>[title, journal, DOI]</small></div>
+<div class="item"><strong>Fadilah et al. (2025)</strong><br><small>[title, journal, DOI]</small></div>
+<div class="item"><strong>Fadilah et al. (2026)</strong><br><small>[title, journal, DOI]</small></div>
+<p class="muted">Journals: <em>Ecological Engineering &amp; Environmental Technology</em>; <em>Environmental Analysis, Health and Toxicology</em>.</p>
 </section>
 
-<section class="view" id="publications">
-<h1>Publications</h1>
-<p class="muted">Add titles, co-authors and DOIs to each entry below.</p>
-<div class="pub"><strong>Fadilah et al. (2024)</strong><br><small>Journal: <em>Ecological Engineering &amp; Environmental Technology</em> or <em>Environmental Analysis, Health and Toxicology</em> · [title, DOI]</small></div>
-<div class="pub"><strong>Fadilah et al. (2025)</strong><br><small>[title, journal, DOI]</small></div>
-<div class="pub"><strong>Fadilah et al. (2026)</strong><br><small>[title, journal, DOI]</small></div>
-<p class="muted">Topics across these papers: acute metal toxicity, cadmium-specific effects, triclosan toxicity.</p>
+<section class="view" id="lectures">
+<h1>Lectures</h1>
+<p class="muted">Replace these placeholders with your courses and talks.</p>
+<h2>Courses</h2>
+<div class="item"><strong>[Course title]</strong><br><small>[University, semester, level]</small></div>
+<div class="item"><strong>[Course title]</strong><br><small>[University, semester, level]</small></div>
+<h2>Invited talks and presentations</h2>
+<div class="item"><strong>[Talk title]</strong><br><small>[Event, place, date]</small></div>
+</section>
+
+<section class="view" id="news">
+<h1>News</h1>
+<p class="muted">Newest first. Replace the placeholders with your updates.</p>
+<div class="item"><span class="date">[Month 2026]</span> [New paper, award, conference or project announcement]</div>
+<div class="item"><span class="date">[Month 2025]</span> [Update]</div>
+<div class="item"><span class="date">[Month 2024]</span> [Update]</div>
+</section>
+
+<section class="view" id="opinion">
+<h1>Opinion</h1>
+<p>Essays and commentary on aquatic pollution, ecotoxicology and research life. Longer pieces are on my blog.</p>
+<p><a href="https://kabulfadilah.wordpress.com" target="_blank" rel="noopener">Read the blog at kabulfadilah.wordpress.com →</a></p>
+<div class="item"><strong>[Essay title]</strong><br><small>[Date · one-line summary · link]</small></div>
+<div class="item"><strong>[Essay title]</strong><br><small>[Date · one-line summary · link]</small></div>
 </section>
 </main>
 </div>
@@ -97,7 +142,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;text
 
 <script>
 (function(){
-var views=["home","research","publications"];
+var views=["home","profile","research","lectures","news","opinion"];
 function show(){
 var h=(location.hash||"").replace("#","");if(views.indexOf(h)<0)h="home";
 views.forEach(function(v){document.getElementById(v).classList.toggle("on",v===h)});
