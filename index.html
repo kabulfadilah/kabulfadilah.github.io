@@ -1,150 +1,113 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Academic profile and research portfolio of K. Fadil, environmental scientist and lecturer.">
-  <meta name="theme-color" content="#12304a">
-  <title>K. Fadil | Academic Profile</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kabul Fadilah – Aquatic Ecotoxicology</title>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#fff;--fg:#252a34;--muted:#6b7280;--line:#e5e7eb;--accent:#2f6f8f;--card:#f6f8fa}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14181f;--fg:#e4e7ec;--muted:#9aa3b2;--line:#2a313c;--accent:#7cc0de;--card:#1c222b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14181f;--fg:#e4e7ec;--muted:#9aa3b2;--line:#2a313c;--accent:#7cc0de;--card:#1c222b;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 "Source Sans Pro",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.masthead{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.mast-in{max-width:1080px;margin:0 auto;padding:.8rem 1.2rem;display:flex;gap:1.4rem;align-items:center;flex-wrap:wrap}
+.mast-in .title{font-weight:700;color:var(--fg);margin-right:auto}
+.mast-in a.nav{color:var(--fg)}.mast-in a.nav.on{color:var(--accent);font-weight:600}
+.wrap{max-width:1080px;margin:0 auto;padding:2rem 1.2rem 3rem;display:grid;grid-template-columns:230px 1fr;gap:3rem}
+aside{text-align:center}
+.avatar{width:170px;height:170px;border-radius:50%;margin:0 auto 1rem;display:grid;place-items:center;font-size:3.4rem;font-weight:700;color:#fff;background:linear-gradient(135deg,#2f6f8f,#4fa59b)}
+aside h3{margin:.2rem 0;font-size:1.3rem}
+aside .bio{color:var(--muted);font-size:.92rem;margin:.3rem 0 1rem}
+.follow{border:1px solid var(--line);background:var(--card);color:var(--fg);padding:.4rem 1rem;border-radius:4px;cursor:pointer;font:inherit}
+.links{list-style:none;margin:1rem 0 0;padding:0;font-size:.95rem;text-align:left;display:none}
+.links.open{display:block}.links li{padding:.25rem 0}
+.meta{list-style:none;padding:0;margin:1rem 0 0;font-size:.93rem;color:var(--muted);text-align:left}
+main h1{margin-top:0;font-size:2rem;border-bottom:1px solid var(--line);padding-bottom:.4rem}
+main h2{margin-top:2rem;font-size:1.3rem}
+.view{display:none}.view.on{display:block}
+.pub{padding:.9rem 1rem;margin:.8rem 0;background:var(--card);border-left:3px solid var(--accent);border-radius:3px}
+.pub small,.muted{color:var(--muted)}
+.tags span{display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.1rem .7rem;margin:0 .3rem .3rem 0;font-size:.85rem}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;text-align:center;padding:1.2rem}
+@media(max-width:760px){.wrap{grid-template-columns:1fr;gap:1.5rem}.avatar{width:130px;height:130px;font-size:2.6rem}.meta{text-align:center}}
+</style>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="#home">KF<span>.</span></a>
-      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-      <div class="nav-links">
-        <a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a>
-        <a href="#experience">Experience</a><a href="#contact" class="nav-contact">Contact</a>
-      </div>
-    </nav>
-  </header>
+<header class="masthead"><div class="mast-in">
+<a class="title" href="#home">Aquatic Ecotoxicology &amp; Ultrafine Bubbles</a>
+<a class="nav" data-v="research" href="#research">Research</a>
+<a class="nav" data-v="publications" href="#publications">Publications</a>
+<a class="nav" href="https://kabulfadilah.wordpress.com" target="_blank" rel="noopener">Blog</a>
+</div></header>
 
-  <main id="main">
-    <section class="hero section" id="home">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">ACADEMIC PROFILE · ENVIRONMENTAL SCIENCE</p>
-          <h1>K. Fadil</h1>
-          <h2>Environmental Scientist <span>&amp;</span> Lecturer</h2>
-          <p class="hero-text">Exploring aquatic pollution, ecotoxicology, and practical approaches to improve environmental quality through research, education, and collaboration.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#research">Explore my research <span>↗</span></a>
-            <a class="text-link" href="#contact">Get in touch</a>
-          </div>
-          <div class="hero-meta">
-            <span><i class="status-dot"></i> Lecturer · Indonesia</span>
-            <span>Environmental monitoring &amp; aquatic ecotoxicology</span>
-          </div>
-        </div>
-        <aside class="profile-panel">
-          <div class="portrait-placeholder" aria-label="Profile photo placeholder">
-            <span class="portrait-initials">KF</span>
-            <span class="portrait-hint">Add your photo<br>to assets/profile.jpg</span>
-          </div>
-          <div class="profile-caption">
-            <p class="caption-label">CURRENT POSITION</p>
-            <strong>Assistant Professor (Asisten Ahli)</strong>
-            <span>Permanent non-civil-servant lecturer · Public university, Indonesia</span>
-          </div>
-        </aside>
-      </div>
-      <div class="hero-rule container"><span>01</span><span>RESEARCH · TEACHING · COLLABORATION</span></div>
-    </section>
+<div class="wrap">
+<aside>
+<div class="avatar" aria-hidden="true">KF</div>
+<h3>Kabul Fadilah</h3>
+<p class="bio">Aquatic ecotoxicologist studying how ultrafine bubble water shapes contaminant toxicity.</p>
+<button class="follow" id="fbtn" aria-expanded="false">Follow</button>
+<ul class="links" id="flinks">
+<li><a href="https://kabulfadilah.wordpress.com" target="_blank" rel="noopener">Blog (WordPress)</a></li>
+<li><a href="mailto:you@example.com">Email</a></li>
+<li><a href="#">Google Scholar</a></li>
+<li><a href="#">ORCID</a></li>
+<li><a href="#">Scopus</a></li>
+</ul>
+<ul class="meta"><li>Surabaya, Indonesia</li><li>UPN “Veteran” Jawa Timur</li></ul>
+</aside>
 
-    <section class="section section-light" id="about">
-      <div class="container two-column">
-        <div>
-          <p class="eyebrow">01 / ABOUT</p>
-          <h2 class="section-title">Science for healthier<br><em>aquatic environments.</em></h2>
-        </div>
-        <div class="prose">
-          <p>I am an environmental scientist and university lecturer whose work focuses on aquatic ecotoxicology, environmental monitoring, and the effects of contaminants on freshwater organisms.</p>
-          <p>My research combines organism-level responses with biochemical and ecological endpoints to better understand pollutant impacts and evaluate approaches that may reduce environmental risks. I am also interested in connecting scientific evidence with industry needs and environmental decision-making.</p>
-          <div class="fact-grid">
-            <div><strong>PhD</strong><span>Environmental Science &amp; Technology<br>Saitama University, Japan</span></div>
-            <div><strong>Focus</strong><span>Aquatic ecotoxicology<br>Environmental quality</span></div>
-            <div><strong>Approach</strong><span>Experimental research<br>Evidence-based assessment</span></div>
-            <div><strong>Based in</strong><span>Indonesia</span></div>
-          </div>
-        </div>
-      </div>
-    </section>
+<main>
+<section class="view" id="home">
+<h1>Kabul Fadilah</h1>
+<p>PhD-level researcher in aquatic ecotoxicology<br>UPN Jatim (Indonesia)</p>
+<p>I study how <strong>ultrafine bubble (UFB) water</strong> changes the toxicity of contaminants to freshwater organisms. My test organism is the chironomid midge <em>Polypedilum nubifer</em>, a sensitive benthic species that lets me measure acute and sublethal responses under controlled exposure conditions.</p>
+<p>My published work covers acute metal toxicity, cadmium-specific effects, and the toxicity of triclosan. Papers have appeared in <em>Ecological Engineering &amp; Environmental Technology</em> and <em>Environmental Analysis, Health and Toxicology</em> (Fadilah et al. 2024, 2025, 2026).</p>
+<h2>Research focus</h2>
+<div class="tags"><span>Ultrafine bubbles</span><span>Metal toxicity</span><span>Cadmium</span><span>Triclosan</span><span>Chironomidae</span><span><em>Polypedilum nubifer</em></span></div>
+<p><a href="#research">More about my research →</a> &nbsp; <a href="#publications">Publications →</a></p>
+</section>
 
-    <section class="section" id="research">
-      <div class="container">
-        <div class="section-heading">
-          <div><p class="eyebrow">02 / RESEARCH</p><h2 class="section-title">Research interests</h2></div>
-          <p class="section-intro">Understanding contaminant effects and developing knowledge that supports better water and ecosystem management.</p>
-        </div>
-        <div class="research-grid">
-          <article class="research-card"><span class="card-number">01</span><div class="card-icon">≈</div><h3>Aquatic Ecotoxicology</h3><p>Assessing the toxicity of metals and organic pollutants using freshwater organisms and multiple biological endpoints.</p><span class="tag">Toxicity assessment</span></article>
-          <article class="research-card"><span class="card-number">02</span><div class="card-icon">⌁</div><h3>Emerging Contaminants</h3><p>Investigating the occurrence, fate, and ecological effects of pharmaceuticals, personal care products, pesticides, and other contaminants of concern.</p><span class="tag">PPCPs · Pesticides</span></article>
-          <article class="research-card"><span class="card-number">03</span><div class="card-icon">◌</div><h3>Water Treatment &amp; Remediation</h3><p>Exploring treatment approaches and nature-based solutions to mitigate contaminant exposure and improve aquatic environmental quality.</p><span class="tag">Mitigation strategies</span></article>
-          <article class="research-card"><span class="card-number">04</span><div class="card-icon">⌖</div><h3>Environmental Monitoring</h3><p>Applying biological and chemical monitoring to understand environmental conditions and support ecosystem assessment.</p><span class="tag">Biomonitoring</span></article>
-        </div>
-      </div>
-    </section>
+<section class="view" id="research">
+<h1>Research</h1>
+<h2>Ultrafine bubble water and toxicity modulation</h2>
+<p>Ultrafine bubbles are gas bubbles below one micrometre in diameter that persist in water for long periods. My research asks whether UFB-treated water alters how toxicants affect aquatic organisms, and what that means for environmental engineering and risk assessment.</p>
+<h2>Test organism</h2>
+<p><em>Polypedilum nubifer</em> (Chironomidae) is used as the model organism across my toxicity assays.</p>
+<h2>Contaminants studied</h2>
+<ul><li>Metals: acute toxicity assays</li><li>Cadmium: specific effects</li><li>Triclosan: toxicity assessment</li></ul>
+</section>
 
-    <section class="section section-blue" id="publications">
-      <div class="container">
-        <div class="section-heading section-heading-light">
-          <div><p class="eyebrow">03 / SELECTED WORK</p><h2 class="section-title">Selected publications</h2></div>
-          <p class="section-intro">A selection of research outputs. Add publication years, full author lists, and verified DOI links before publishing.</p>
-        </div>
-        <div class="publication-list">
-          <article class="publication">
-            <span class="pub-type">RESEARCH ARTICLE</span>
-            <div><h3>Effects of ultrafine bubble water on acute metal toxicity in the non-biting midge <em>Polypedilum nubifer</em></h3><p class="pub-journal">Ecological Engineering &amp; Environmental Technology</p><a class="pub-link" href="#" data-placeholder-link>ADD DOI / ARTICLE LINK ↗</a></div>
-            <span class="pub-index">01</span>
-          </article>
-          <article class="publication">
-            <span class="pub-type">RESEARCH ARTICLE</span>
-            <div><h3>Influence of Ultrafine Bubbles (UFBs) on Cadmium Toxicity in <em>Polypedilum nubifer</em> (Chironomidae)</h3><p class="pub-journal">Environmental Analysis Health and Toxicology</p><a class="pub-link" href="#" data-placeholder-link>ADD DOI / ARTICLE LINK ↗</a></div>
-            <span class="pub-index">02</span>
-          </article>
-          <article class="publication">
-            <span class="pub-type">RESEARCH ARTICLE</span>
-            <div><h3>Mitigating the Toxicity of Metal-Based and Organic Pollutants in Chironomid Using Ultrafine Bubbles: A Multilevel Ecotoxicological Assessment</h3><p class="pub-journal">PhD dissertation · Saitama University</p><a class="pub-link" href="#contact">REQUEST DETAILS ↗</a></div>
-            <span class="pub-index">03</span>
-          </article>
-        </div>
-        <p class="publication-note">For a complete and up-to-date list, visit <a href="#" data-placeholder-link>Google Scholar</a> or <a href="#" data-placeholder-link>ORCID</a> after adding your profile URLs.</p>
-      </div>
-    </section>
+<section class="view" id="publications">
+<h1>Publications</h1>
+<p class="muted">Add titles, co-authors and DOIs to each entry below.</p>
+<div class="pub"><strong>Fadilah et al. (2024)</strong><br><small>Journal: <em>Ecological Engineering &amp; Environmental Technology</em> or <em>Environmental Analysis, Health and Toxicology</em> · [title, DOI]</small></div>
+<div class="pub"><strong>Fadilah et al. (2025)</strong><br><small>[title, journal, DOI]</small></div>
+<div class="pub"><strong>Fadilah et al. (2026)</strong><br><small>[title, journal, DOI]</small></div>
+<p class="muted">Topics across these papers: acute metal toxicity, cadmium-specific effects, triclosan toxicity.</p>
+</section>
+</main>
+</div>
 
-    <section class="section section-light" id="experience">
-      <div class="container two-column">
-        <div><p class="eyebrow">04 / EXPERIENCE</p><h2 class="section-title">Academic journey</h2><p class="section-intro">Research, teaching, and professional service in environmental science.</p></div>
-        <div class="timeline">
-          <article class="timeline-item"><span class="timeline-date">2023 — 2026</span><div><h3>Doctoral Research</h3><p class="timeline-place">Saitama University · Japan</p><p>Environmental Science and Technology. Research on multilevel ecotoxicological responses of chironomid larvae exposed to metal-based and organic pollutants.</p></div></article>
-          <article class="timeline-item"><span class="timeline-date">2018 — 2020</span><div><h3>Master's Research</h3><p class="timeline-place">Saitama University · Japan</p><p>Graduate study and research in environmental science and technology.</p></div></article>
-          <article class="timeline-item"><span class="timeline-date">Current</span><div><h3>Lecturer · Assistant Expert (Asisten Ahli)</h3><p class="timeline-place">Public university · Indonesia</p><p>Teaching and research in environmental science, aquatic ecotoxicology, and environmental monitoring.</p></div></article>
-          <article class="timeline-item"><span class="timeline-date">2021 — 2025</span><div><h3>Board Member · Communication &amp; Publication</h3><p class="timeline-place">Indonesian Limnology Society</p><p>Professional contribution to scientific communication and publication activities.</p></div></article>
-        </div>
-      </div>
-    </section>
+<footer>© 2026 Kabul Fadilah · Layout inspired by AcademicPages</footer>
 
-    <section class="section" id="contact">
-      <div class="container contact-panel">
-        <div><p class="eyebrow">05 / CONTACT</p><h2 class="section-title">Let's connect.</h2><p class="contact-copy">I welcome opportunities for research collaboration, academic exchange, and discussions related to aquatic environmental quality.</p></div>
-        <div class="contact-links">
-          <a href="mailto:your.email@university.ac.id"><span>Email</span><strong>your.email@university.ac.id ↗</strong></a>
-          <a href="#" data-placeholder-link><span>Google Scholar</span><strong>View research profile ↗</strong></a>
-          <a href="#" data-placeholder-link><span>ORCID</span><strong>0000-0000-0000-0000 ↗</strong></a>
-          <a href="#" data-placeholder-link><span>LinkedIn</span><strong>Connect professionally ↗</strong></a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container footer-inner"><a class="brand brand-footer" href="#home">KF<span>.</span></a><p>© <span id="year"></span> K. Fadil. Academic profile.</p><a href="#home">Back to top ↑</a></div>
-  </footer>
-  <script src="script.js"></script>
+<script>
+(function(){
+var views=["home","research","publications"];
+function show(){
+var h=(location.hash||"").replace("#","");if(views.indexOf(h)<0)h="home";
+views.forEach(function(v){document.getElementById(v).classList.toggle("on",v===h)});
+document.querySelectorAll("a.nav[data-v]").forEach(function(a){a.classList.toggle("on",a.dataset.v===h)});
+window.scrollTo(0,0);
+}
+window.addEventListener("hashchange",show);show();
+var b=document.getElementById("fbtn"),l=document.getElementById("flinks");
+b.addEventListener("click",function(){var o=l.classList.toggle("open");b.setAttribute("aria-expanded",o)});
+})();
+</script>
 </body>
 </html>
