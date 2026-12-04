@@ -35,6 +35,7 @@ main h2{margin-top:2rem;font-size:1.3rem}
 .date{display:inline-block;min-width:6.5rem;color:var(--muted);font-size:.9rem}
 .tags span{display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.1rem .7rem;margin:0 .3rem .3rem 0;font-size:.85rem}
 .info{list-style:none;padding:0;margin:1rem 0 0;text-align:left;font-size:.93rem}.info li{display:flex;gap:.6rem;align-items:flex-start;padding:.3rem 0;color:var(--muted)}.info svg,.info .bd{flex:none;width:18px;height:18px;margin-top:.2rem;color:var(--accent)}.info .bd{display:grid;place-items:center;border:1.5px solid currentColor;border-radius:50%;font-size:.6rem;font-weight:700;line-height:1}.info a,.info span.t{color:var(--fg);overflow-wrap:anywhere}
+.tbl-wrap{overflow-x:auto}table.grid{width:100%;border-collapse:collapse;font-size:.95rem}table.grid th,table.grid td{text-align:left;padding:.6rem .8rem;border-bottom:1px solid var(--line);vertical-align:top}table.grid th{background:var(--card);font-weight:600}
 footer{border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;text-align:center;padding:1.2rem}
 @media(max-width:760px){.wrap{grid-template-columns:1fr;gap:1.5rem}.avatar{width:130px;height:130px;font-size:2.6rem}.meta{text-align:center}}
 </style>
@@ -121,8 +122,12 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;text
 
 <section class="view" id="award">
 <h1>Award</h1>
-<p class="muted">Research grants, from my <a href="https://sinta.kemdiktisaintek.go.id/authors/profile/6762556/?view=researches" target="_blank" rel="noopener">SINTA profile</a>.</p>
-<div class="item"><span class="date">2022</span> <strong>Asesmen Kualitas Air dan River Ecosystem Health Kali Surabaya</strong><br><small>Role: Leader &middot; Funding: DIPA Universitas Pembangunan Nasional Veteran Jawa Timur (RISDA), internal source &middot; Rp 12,300,000 &middot; Approved<br>Team: Syadzadhiya Qothrunada Zakiyayasin Nisa; Muhammad Abdus Salam Jawwad</small></div>
+<div class="tbl-wrap"><table class="grid">
+<thead><tr><th>Year</th><th>Title</th><th>Role</th><th>Funding source</th></tr></thead>
+<tbody>
+<tr><td>2022</td><td>Asesmen Kualitas Air dan River Ecosystem Health Kali Surabaya</td><td>Principal investigator</td><td>DIPA Universitas Pembangunan Nasional Veteran Jawa Timur (RISDA)</td></tr>
+</tbody>
+</table></div>
 </section>
 
 <section class="view" id="lectures">
