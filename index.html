@@ -45,6 +45,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;text
 <a class="nav" data-v="home" href="#home">Home</a>
 <a class="nav" data-v="profile" href="#profile">Profile</a>
 <a class="nav" data-v="research" href="#research">Research</a>
+<a class="nav" data-v="publications" href="#publications">Publications</a>
 <a class="nav" data-v="award" href="#award">Award</a>
 <a class="nav" data-v="lectures" href="#lectures">Lectures</a>
 <a class="nav" data-v="news" href="#news">News</a>
@@ -76,7 +77,8 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;text
 <h2>Explore</h2>
 <ul>
 <li><a href="#profile">Profile</a>: background and affiliation</li>
-<li><a href="#research">Research</a>: projects and publications</li>
+<li><a href="#research">Research</a>: research interests and projects</li>
+<li><a href="#publications">Publications</a>: papers and articles</li>
 <li><a href="#award">Award</a>: awards and grants</li>
 <li><a href="#lectures">Lectures</a>: teaching and talks</li>
 <li><a href="#news">News</a>: latest updates</li>
@@ -99,7 +101,11 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;text
 
 <section class="view" id="research">
 <h1>Research</h1>
-<h2>Publications</h2>
+<p class="muted">Content coming soon.</p>
+</section>
+
+<section class="view" id="publications">
+<h1>Publications</h1>
 <p class="muted">Listed from my <a href="https://orcid.org/0000-0001-5100-7497" target="_blank" rel="noopener">ORCID record</a>, newest first.</p>
 <div class="item"><span class="date">2026</span> <strong>Effects of ultrafine bubble water on acute metal toxicity in the non-biting midge <em>Polypedilum nubifer</em></strong><br><small>Fadilah K., Sawada Y., Kamura K., Fujino T. <em>Ecological Engineering &amp; Environmental Technology</em>. <a href="https://doi.org/10.12912/27197050/220245" target="_blank" rel="noopener">doi:10.12912/27197050/220245</a></small></div>
 <div class="item"><span class="date">2026</span> <strong>Influence of Ultrafine Bubbles (UFBs) on Cadmium Toxicity in <em>Polypedilum nubifer</em> (Chironomidae)</strong><br><small>Fadilah K., Sawada Y., Kamura K., Fujino T. <em>Environmental Analysis Health and Toxicology</em>. <a href="https://doi.org/10.5620/eaht.2026010" target="_blank" rel="noopener">doi:10.5620/eaht.2026010</a></small></div>
@@ -152,7 +158,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;text
 
 <script>
 (function(){
-var views=["home","profile","research","award","lectures","news","opinion"];
+var views=["home","profile","research","publications","award","lectures","news","opinion"];
 function show(){
 var h=(location.hash||"").replace("#","");if(views.indexOf(h)<0)h="home";
 views.forEach(function(v){document.getElementById(v).classList.toggle("on",v===h)});
